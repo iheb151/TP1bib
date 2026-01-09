@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TP1bib/TP1bib.vcxproj" Id="0ca78408-2bb9-4dcd-bec7-071556f7858a" />
+</Solution>
